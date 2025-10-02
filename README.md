@@ -1,0 +1,2 @@
+# Adaptive-XAI-System-for-Mental-Health-Diagnosis-using-Multimodal-Signals
+A deep learning-based system for diagnosing mental health conditions (such as depression or anxiety) using multimodal signals, including speech, text, and physiological data. The system leverages adaptive XAI to provide personalized explanations for each patient’s diagnosis, ensuring transparency and fairness across demographics.
