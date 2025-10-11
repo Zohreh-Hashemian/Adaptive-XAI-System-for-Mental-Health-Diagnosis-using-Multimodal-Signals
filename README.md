@@ -64,19 +64,18 @@ Key objectives:
 - Modality contribution plots  
 - Comparison with baseline models  
 
----
 ## Project Structure
 
+```text
 Adaptive-XAI-Mental-Health/
-│
-├── data/                # Store datasets
-├── notebooks/           # Data exploration and preprocessing notebooks
-├── src/                 # Main project code
-│   ├── preprocessing.py
-│   ├── models.py
-│   ├── train.py
-│   ├── explainability.py
-│   └── evaluation.py
-├── README.md
-└── requirements.txt
+  data/                # Store datasets
+  notebooks/           # Data exploration and preprocessing notebooks
+  src/                 # Main project code
+    preprocessing.py
+    models.py
+    train.py
+    explainability.py
+    evaluation.py
+  README.md
+  requirements.txt
 
