@@ -69,27 +69,14 @@ Key objectives:
 
 Adaptive-XAI-Mental-Health/
 │
-├── data/ # Store datasets
-├── notebooks/ # Data exploration and preprocessing notebooks
-├── src/ # Main project code
-│ ├── preprocessing.py
-│ ├── models.py
-│ ├── train.py
-│ ├── explainability.py
-│ └── evaluation.py
+├── data/                # Store datasets
+├── notebooks/           # Data exploration and preprocessing notebooks
+├── src/                 # Main project code
+│   ├── preprocessing.py
+│   ├── models.py
+│   ├── train.py
+│   ├── explainability.py
+│   └── evaluation.py
 ├── README.md
 └── requirements.txt
-
-
----
-
-## Contributions
-
-- Multimodal deep learning models integrating speech, text, and physiological data  
-- Adaptive XAI for interpretable and personalized diagnoses  
-- Fairness and transparency considerations across patient demographics  
-
-
-
-## Project Structure
 
